@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/nishant-kumar-771b062a5"><img src="https://img.shields.io/badge/LinkedIn-Nishant%20Kumar-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:nishant9144@gmail.com"><img src="https://img.shields.io/badge/Email-nishant9144%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://codeforces.com/profile/nishant_hardy"><img src="https://img.shields.io/badge/Codeforces-Expert%20(1692)-1F8ACB?logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+  <a href="https://codeforces.com/profile/nishant_hardy"><img src="https://img.shields.io/badge/Codeforces-Expert%20(1695)-1F8ACB?logo=codeforces&logoColor=white" alt="Codeforces"/></a>
   <img src="https://img.shields.io/badge/Open%20to-full--time%20roles%20from%20July%202027-2EA44F" alt="Open to full-time roles from July 2027"/>
 </p>
 
@@ -65,5 +65,5 @@ Built an automated candidate-vs-baseline API regression suite (Java, REST Assure
 ### 🏆 Achievements
 
 - **JEE Advanced 2023:** All India Rank 584 (150,000+ candidates) · **JEE Main:** AIR 638 (99.95 percentile)
-- **Competitive programming:** Codeforces Expert (max 1692) · 3★ CodeChef
+- **Competitive programming:** Codeforces Expert (max 1695) · 3★ CodeChef
 - **NSEP 2023:** top 1% nationwide · **KVPY 2021:** AIR 1275
